@@ -1,2 +1,2 @@
-+ hey
-+ dawg
+* **Developer's Guide**
+* [[Getting Started | Home]]
